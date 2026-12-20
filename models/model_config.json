@@ -1,0 +1,7 @@
+{
+    "threshold": 0.35,
+    "positive_class": "Yes",
+    "negative_class": "No",
+    "model_type": "Logistic Regression",
+    "project": "Customer Churn Prediction"
+}
